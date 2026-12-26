@@ -1,0 +1,13 @@
+# Compiled C / C++ binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+a.out
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
